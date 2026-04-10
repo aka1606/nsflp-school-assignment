@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+ENV/
+
+# Data & Cache
+cache/
+.ipynb_checkpoints/
+
+# IDE & outils locaux
+.vscode/
+.idea/
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+*.tmp
+
+# Secrets / config locaux
+.env
+.env.*
+
+# Données brutes volumineuses (>100 Mo — non trackées par Git)
+data/raw/Filosofi2017_carreaux_200m_met.csv
+data/raw/population.csv
+
+# Project Specific — fichiers générés
+outputs/figures/*.png
+outputs/cartes/lycees_beta/cartes_beta/
+outputs/cartes/comparaison/
+outputs/cartes/sectorisation_reelle/
+outputs/rapports/*.md
+outputs/affectations/
